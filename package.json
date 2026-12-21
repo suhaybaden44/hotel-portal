@@ -1,0 +1,15 @@
+{
+  "name": "hotel-qr-wifi-portal",
+  "version": "1.0.0",
+  "description": "Ultra-fast independent Hotel QR Digital Menu & Guest Wi-Fi Captive Portal module with MikroTik RouterOS integration",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
